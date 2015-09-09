@@ -15,6 +15,7 @@ Core Architecture
 - Wake up screen when tilted quickly
 - Benchmark and optimize battery life
 - Design a watch-phone bluetooth protocol
+- Investigate what kind of open-source personal assistant could be used (Sirius, Jasper... ?)
 
 User Experience
 ===============
