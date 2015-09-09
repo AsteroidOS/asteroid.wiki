@@ -16,6 +16,7 @@ Core Architecture
 - Benchmark and optimize battery life
 - Design a watch-phone bluetooth protocol
 - Investigate what kind of open-source personal assistant could be used (Sirius, Jasper... ?)
+- Shrink android_manifest the same way as Mer did with droid-hal
 
 User Experience
 ===============
