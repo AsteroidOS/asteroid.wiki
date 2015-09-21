@@ -1,4 +1,4 @@
-A smartwatch is a relatively new type of device that hasn't yet been explored to its full potential. This page aims at highlighting some of the key concepts that are important to make a smartwatch usage a pleasure. It also tries to imagine some of the characteristics of the Asteroid UI.
+A smartwatch is a relatively new type of device that hasn't yet been explored to its full potential. This page aims at highlighting some of the key concepts that are important to make a smartwatch usage pleasurable. It also tries to imagine some of the characteristics of the Asteroid UI.
 
 ### A smartwatch is not a small smartphone
 A common misconception about smartwatches is that they are just like a smartphone but with less features and screen-space. It might be frustrating first but a smartwatch isn't, can't and won't be used like a smartphone. Nobody will ever spend 5 minutes reading an article in the bus on its watch if it can be done more comfortably with a smartphone.
