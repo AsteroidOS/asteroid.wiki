@@ -1,7 +1,7 @@
 A smartwatch is a relatively new type of device that hasn't yet been explored to its full potential. This page aims at highlighting some of the key concepts that are important to make the usage of a smartwatch pleasurable. It also tries to imagine some of the characteristics of the Asteroid UI.
 
 ### A smartwatch is not a small smartphone
-A common misconception about smartwatches is that they are just like a smartphone but with less features and screen-space. It might be frustrating first but a smartwatch isn't, can't and won't be used like a smartphone. Nobody will ever spend 5 minutes reading an article in the bus on its watch if it can be done more comfortably with a smartphone.
+A common misconception about smartwatches is that they are just like a smartphone but with less features and screen-space. It might be frustrating at first but a smartwatch isn't, can't and won't be used like a smartphone. Nobody will ever spend 5 minutes reading an article in the bus on its watch if it can be done more comfortably with a smartphone.
 
 In fact a smartwatch is just as its name suggests, a watch with extra features. We've got to think of the smartwatch usage as a watch usage. Most of the time the user doesn't want to spend more than 5 seconds watching the smartwatch screen. It's important to always keep in mind that complex interactions are often a bad idea on a smartwatch.
 
