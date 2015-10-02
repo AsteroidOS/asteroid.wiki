@@ -18,16 +18,19 @@ Core Architecture
 - Investigate what kind of open-source personal assistant could be used (Sirius, Jasper... ?)
 - Shrink android_manifest the same way as Mer did with droid-hal
 
-User Experience
-===============
-##### WARNING: Always keep in mind that a smartwatch is not a shrinked smartphone and the user often doesn't want to spend more than 5 seconds watching Asteroid
-- Design a truly watch-oriented home screen (both suitable for square and round screens)
-- Create the following apps:
-    - Settings
-    - Timer
-    - Alarm
-    - Compass
-    - Agenda
+Applications
+============
+- Settings
+- Timer
+- Alarm
+- Compass
+- Agenda
+- Phone answering
+- Music player (via bluetooth)
+- Memo (text and voice)
+- Maps (offline with maps.me ?)
+- Health tracker
+- Weather
 
 Infrastructure
 ==============
