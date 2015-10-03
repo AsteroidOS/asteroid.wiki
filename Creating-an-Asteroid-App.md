@@ -18,6 +18,8 @@ This will generate an installation script in *tmp-glibc/deploy/sdk/*, you can ru
 This script will install the cross compiler and ARM libraries in */usr/local/oecore-x86_64* by default, along with a script that needs to be sourced before every build. If you want to build a simple project via the terminal, this can be done like that:
 
     source /usr/local/oecore-x86_64/environment-setup-armv7a-vfp-neon-oe-linux-gnueabi
+    qmake
+    make
 
 ### Configure QtCreator for cross compilation
 Before running QtCreator you must run the previously mentioned script:
