@@ -1,0 +1,37 @@
+For now, the app creation process for Asteroid needs some efforts in order to generate and install the Software Development Kit. However, the SDK installation should be made easier in the future.
+
+### Install the Cross Compilation Toolchain
+If you've already got an OpenEmbedded build directory via the 'Building Asteroid' page, cd to that directory. Else, create one with:
+
+    git clone https://github.com/Asteroid-Project/asteroid
+    cd asteroid/
+
+Then, build the cross compilation toolchain with:
+
+    . ./prepare-build.sh dory
+    bitbake meta-toolchain-qt5
+
+This will generate an installation script in *tmp-glibc/deploy/sdk/*, you can run it as follow:
+
+    tmp-glibc/deploy/sdk/oecore-x86_64-armv7a-vfp-neon-toolchain-nodistro.0.sh
+
+This script will install the cross compiler and ARM libraries in */usr/local/oecore-x86_64* by default, along with a script that needs to be sourced before every build. If you want to build a simple project via the terminal, this can be done like that:
+
+    source /usr/local/oecore-x86_64/environment-setup-armv7a-vfp-neon-oe-linux-gnueabi
+
+### Configure QtCreator for cross compilation
+Before running QtCreator you must run the previously mentioned script:
+
+    source /usr/local/oecore-x86_64/environment-setup-armv7a-vfp-neon-oe-linux-gnueabi
+    qtcreator
+
+This can be done automatically by prepending "source /usr/local/oecore-x86_64/environment-setup-armv7a-vfp-neon-oe-linux-gnueabi" before #!/bin/sh in */usr/bin/qtcreator.sh*
+
+Now that you are in QtCreator go to '*Tools->Options->Build & Run*' and 
+* In the Compilers tab add the following g++: */usr/local/oecore-x86_64/sysroots/x86_64-oesdk-linux/usr/bin/arm-oe-linux-gnueabi/arm-oe-linux-gnueabi-g++*
+* In the Qt Versions tab add the following qmake: */usr/local/oecore-x86_64/sysroots/x86_64-oesdk-linux/usr/bin/qt5/qmake*
+* In the Kits tab add a kit with the previously chosen Qt5 version and compiler, set the sysroot to */usr/local/oecore-x86_64/sysroots/armv7a-vfp-neon-oe-linux-gnueabi/* and let the other variables empty.
+
+**TODO:** Setup '*Tools->Options->Devices*' for app installation
+
+**TODO:** Build a HelloWorld demo
