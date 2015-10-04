@@ -1,5 +1,3 @@
-# Welcome to the Asteroid project wiki
-### What is Asteroid
 Asteroid is a free and open-source community-centered smartwatch platform based on Qt5, OpenEmbedded and libhybris. [Qt5](http://qt.io/) is used to create a rock-solid user experience, [OpenEmbedded](http://www.openembedded.org/wiki/Main_Page) provides the build system and core components of the distribution and [libhybris](https://github.com/libhybris/libhybris) allows Asteroid to be run on top of Android Wear devices. It shares a lot of technological and philosophical choices with smartphones projects such as SailfishOS, NemoMobile, WebOS-Ports, SHR or Ubuntu Touch but adapted to the needs of smartwatches. For now the project is still in early stages and is in need of contributors.
 
 ### How can I contribute to Asteroid
