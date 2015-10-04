@@ -34,6 +34,19 @@ Now that you are in QtCreator go to '*Tools->Options->Build & Run*' and
 * In the Qt Versions tab add the following qmake: */usr/local/oecore-x86_64/sysroots/x86_64-oesdk-linux/usr/bin/qt5/qmake*
 * In the Kits tab add a kit with the previously chosen Qt5 version and compiler, set the sysroot to */usr/local/oecore-x86_64/sysroots/armv7a-vfp-neon-oe-linux-gnueabi/* and let the other variables empty.
 
-**TODO:** Setup '*Tools->Options->Devices*' for app installation
+**TODO:** Setup '*Tools->Options->Devices*' for automatic app installation (needs SSH: over PPP over adb ??)
 
-**TODO:** Build a HelloWorld demo
+### Hello World!
+A demo QML App has been made to make the first step into Asteroid development easier. You can clone it, build it, install it and then modify it to follow  your needs:
+
+    git clone https://github.com/Asteroid-Project/asteroid-helloworld
+    cd asteroid-helloworld/
+    source /usr/local/oecore-x86_64/environment-setup-armv7a-vfp-neon-oe-linux-gnueabi
+    qmake
+    make
+    adb push helloworld /usr/bin/helloworld
+    adb push helloworld.desktop /usr/share/applications/helloworld.desktop
+
+A new icon should have already appeared on asteroid-launcher, try to run it and you should get the following result:
+<p align="center">[[http://pix.toile-libre.org/upload/original/1443963293.jpg]]</p>
+You can start by modifying helloworld.desktop which describes the icon on the apps launcher. Then modify main.qml to describe your UI. To get started with QML development you can read the [official tutorial](http://doc.qt.io/qt-5/qml-tutorial.html).
