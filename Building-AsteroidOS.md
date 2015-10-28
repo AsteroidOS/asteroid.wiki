@@ -1,9 +1,9 @@
-If you decide to compile Asteroid from source be aware that it's a simple process but the first build might take you a lot of time. Report any problem to the [issues tracker](https://github.com/Asteroid-Project/asteroid/issues): 
+If you decide to compile AsteroidOS from source be aware that it's a simple process but the first build might take you a lot of time. Report any problem to the [issues tracker](https://github.com/AsteroidOS/asteroid/issues): 
 
 ### Building
 Start by cloning the main repository using the following command:
 
-    git clone https://github.com/Asteroid-Project/asteroid
+    git clone https://github.com/AsteroidOS/asteroid
     cd asteroid/
 
 This repository only contains a shell script that populates *src/* with OpenEmbedded and the appropriate layers. Then, it setups the environment for a bitbake build. This command will setup a build for *dory* (the LG G Watch) but *radxa* or *odroid* are two other possibilities.
@@ -16,10 +16,10 @@ Now that the environment is correctly setup, you should be in the build director
 
 After a while, the generated image should be available in *build/tmp-glibc/deploy/images/dory/*.
 
-**TODO:** Add the list of packages that should be installed on the host system in order to build an asteroid image.
+**TODO:** Add the list of packages that should be installed on the host system in order to build an AsteroidOS image.
 
 ### Installing
-In order to use Asteroid, your LG G Watch's bootloader needs to be unlocked. It can be unlocked by rebooting into bootloader mode and unlock it. To reboot your watch to bootloader mode you need to enable developer mode in the android's settings.
+In order to use AsteroidOS, your LG G Watch's bootloader needs to be unlocked. It can be unlocked by rebooting into bootloader mode and unlock it. To reboot your watch to bootloader mode you need to enable developer mode in the android's settings.
 
     adb reboot bootloader
     fastboot oem unlock # Accept the notice message
@@ -30,4 +30,4 @@ You can now try the built image without removing your Android Wear system with t
     adb reboot bootloader
     fastboot boot build/tmp-glibc/deploy/images/dory/zImage-dtb-dory.fastboot
 
-Enjoy ! Note that when Asteroid is up and running you should be able to run adb shell from your computer to get a remote root shell.
+Enjoy ! Note that when AsteroidOS is up and running you should be able to run adb shell from your computer to get a remote root shell.
