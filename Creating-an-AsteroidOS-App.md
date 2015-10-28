@@ -1,9 +1,9 @@
-For now, the app creation process for Asteroid needs some efforts in order to generate and install the Software Development Kit. However, the SDK installation should be made easier in the future.
+For now, the app creation process for AsteroidOS needs some efforts in order to generate and install the Software Development Kit. However, the SDK installation should be made easier in the future.
 
 ### Install the Cross Compilation Toolchain
-If you've already got an OpenEmbedded build directory via the 'Building Asteroid' page, cd to that directory. Else, create one with:
+If you've already got an OpenEmbedded build directory via the 'Building AsteroidOS' page, cd to that directory. Else, create one with:
 
-    git clone https://github.com/Asteroid-Project/asteroid
+    git clone https://github.com/AsteroidOS/asteroid
     cd asteroid/
 
 Then, build the cross compilation toolchain with:
@@ -37,9 +37,9 @@ Now that you are in QtCreator go to '*Tools->Options->Build & Run*' and
 **TODO:** Setup '*Tools->Options->Devices*' for automatic app installation (needs SSH: over PPP over adb ??)
 
 ### Hello World!
-A demo QML App has been made to make the first step into Asteroid development easier. You can clone it, build it, install it and then modify it to follow  your needs:
+A demo QML App has been made to make the first step into AsteroidOS development easier. You can clone it, build it, install it and then modify it to follow  your needs:
 
-    git clone https://github.com/Asteroid-Project/asteroid-helloworld
+    git clone https://github.com/Asteroid/asteroid-helloworld
     cd asteroid-helloworld/
     source /usr/local/oecore-x86_64/environment-setup-armv7a-vfp-neon-oe-linux-gnueabi
     qmake
