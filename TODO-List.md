@@ -1,4 +1,4 @@
-Asteroid is a large project and involves many activities. Here is a list of some of the things that should be done in the future. If you want to get started with one of those task get in touch with us via IRC on #asteroid@irc.freenode.net and take a look at the "Building Asteroid" and "Creating an Asteroid App" pages of this wiki.
+AsteroidOS is a large project and involves many activities. Here is a list of some of the things that should be done in the future. If you want to get started with one of those task get in touch with us via IRC on #asteroid@irc.freenode.net and take a look at the "Building AsteroidOS" and "Creating an AsteroidOS App" pages of this wiki.
 
 ### Devices Porting
 - LG G Watch R
@@ -35,9 +35,9 @@ Asteroid is a large project and involves many activities. Here is a list of some
 - Personal assistant (via [Sirius](http://sirius.clarity-lab.org/) ?)
 
 ### Online Infrastructure
-- Create a Jenkins server for Asteroid daily-builds and packages repositories
+- Create a Jenkins server for AsteroidOS daily-builds and packages repositories
 - Create a Pootle server for translations
 
 ### SDK
-- Port Asteroid to the Android Wear emulator
+- Port AsteroidOS to the Android Wear emulator
 - Package an SDK with Qt Creator
