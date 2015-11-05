@@ -3,7 +3,7 @@ If you decide to compile AsteroidOS from source be aware that it's a simple proc
 ### Building
 Start by cloning the main repository using the following command:
 
-    git clone https://github.com/AsteroidOS/asteroid
+    git clone https://github.com/AsteroidOS/asteroid.git
     cd asteroid/
 
 This repository only contains a shell script that populates *src/* with OpenEmbedded and the appropriate layers. Then, it setups the environment for a bitbake build. This command will setup a build for *dory*, the LG G Watch.
