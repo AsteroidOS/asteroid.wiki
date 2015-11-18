@@ -39,7 +39,7 @@ Now that you are in QtCreator go to '*Tools->Options->Build & Run*' and
 ### Hello World!
 A demo QML App has been made to make the first step into AsteroidOS development easier. You can clone it, build it, install it and then modify it to follow  your needs:
 
-    git clone https://github.com/Asteroid/asteroid-helloworld
+    git clone https://github.com/AsteroidOS/asteroid-helloworld
     cd asteroid-helloworld/
     source /usr/local/oecore-x86_64/environment-setup-armv7a-vfp-neon-oe-linux-gnueabi
     qmake
