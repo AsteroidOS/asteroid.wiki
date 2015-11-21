@@ -50,3 +50,12 @@ A demo QML App has been made to make the first step into AsteroidOS development 
 A new icon should have already appeared on asteroid-launcher, try to run it and you should get the following result:
 <p align="center">[[http://pix.toile-libre.org/upload/original/1443963293.jpg]]</p>
 You can start by modifying helloworld.desktop which describes the icon on the apps launcher. Then modify main.qml to describe your UI. To get started with QML development you can read the [official tutorial](http://doc.qt.io/qt-5/qml-tutorial.html).
+
+### Tips and tricks
+If you want to start your app from the command line open a shell with adb shell and then run
+
+    XDG_RUNTIME_DIR=/tmp helloworld --platform wayland-egl
+
+If you want to disable screen locking for easier development you can enable the demo mode of mce with:
+
+    mcetool -D on
