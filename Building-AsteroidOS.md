@@ -26,10 +26,13 @@ In order to use AsteroidOS, your LG G Watch's bootloader needs to be unlocked. I
 
 Unlocking the bootloader will perform a factory reset, so you must reboot into Android Wear and reenable developer mode and adb debugging.
 
-You can now try the built image without removing your Android Wear system with those commands:
+You can now try the built image without removing your Android Wear system.
 
-    adb push build/tmp-glibc/deploy/images/dory/asteroid-image-dory.ext2 /sdcard/linux/rootfs.ext2 # May take several minutes
+Send the build (which may take several minutes):
+    adb push build/tmp-glibc/deploy/images/dory/asteroid-image-dory.ext2 /sdcard/linux/rootfs.ext2
+
+Boot the build via fastboot (which you must do each time you want to boot into Asteroid instead of Android Wear):
     adb reboot bootloader
     fastboot boot build/tmp-glibc/deploy/images/dory/zImage-dtb-dory.fastboot
 
-Enjoy ! Note that when AsteroidOS is up and running you should be able to run adb shell from your computer to get a remote root shell. (You may need to unplug and replug the USB cable to get adb to recognize the Asteroid system.)
+Enjoy! Note that when AsteroidOS is up and running you should be able to run adb shell from your computer to get a remote root shell. (You may need to unplug and replug the USB cable to get adb to recognize the Asteroid system.)
