@@ -33,6 +33,7 @@ Send the build (which may take several minutes):
     adb push build/tmp-glibc/deploy/images/dory/asteroid-image-dory.ext2 /sdcard/linux/rootfs.ext2
 
 Boot the build via fastboot (which you must do each time you want to boot into Asteroid instead of Android Wear):
+
     adb reboot bootloader
     fastboot boot build/tmp-glibc/deploy/images/dory/zImage-dtb-dory.fastboot
 
