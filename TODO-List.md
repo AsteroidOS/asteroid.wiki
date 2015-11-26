@@ -12,17 +12,16 @@ AsteroidOS is a large project and involves many activities. Here is a list of so
 - Huawei Watch
 
 ### Core Architecture
-- Make BlueZ 5 work
 - Retrieve and process info from the activity sensors on devices that have one
-- Wake up screen when tilted quickly
+- Wake up screen when tilted quickly (MCE)
 - Benchmark and optimize battery life
 - Design a watch-phone bluetooth protocol
-- Investigate what kind of open-source personal assistant could be used (Sirius, Jasper... ?)
 - Shrink android_manifest the same way as Mer did with droid-hal
 
 ### Applications
 - Settings
 - Timer
+- Stopwatch
 - Alarm
 - Compass
 - Agenda
