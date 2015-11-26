@@ -37,4 +37,4 @@ Boot the build via fastboot (which you must do each time you want to boot into A
     adb reboot bootloader
     fastboot boot build/tmp-glibc/deploy/images/dory/zImage-dtb-dory.fastboot
 
-Enjoy! Note that when AsteroidOS is up and running you should be able to run adb shell from your computer to get a remote root shell. (You may need to unplug and replug the USB cable to get adb to recognize the Asteroid system.)
+Enjoy! Note that when AsteroidOS is up and running you should be able to run adb shell from your computer to get a remote root shell.
