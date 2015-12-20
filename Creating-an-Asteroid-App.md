@@ -36,25 +36,25 @@ Now that you are in QtCreator go to '*Tools->Options->Build & Run*' and
 
 **TODO:** Setup '*Tools->Options->Devices*' for automatic app installation (needs SSH: over PPP over adb ??)
 
-### Hello World!
-A demo QML App has been made to make the first step into AsteroidOS development easier. You can clone it, build it, install it and then modify it to follow  your needs:
+### First app
+Asteroid-Calendar can act as a cool QML demo app available to make the first step into AsteroidOS development easier. You can clone it, build it, install it and then modify it to follow  your needs:
 
-    git clone https://github.com/AsteroidOS/asteroid-helloworld
-    cd asteroid-helloworld/
+    git clone https://github.com/AsteroidOS/asteroid-calendar
+    cd asteroid-calendar/
     source /usr/local/oecore-x86_64/environment-setup-armv7a-vfp-neon-oe-linux-gnueabi
     qmake
     make
-    adb push helloworld /usr/bin/helloworld
-    adb push helloworld.desktop /usr/share/applications/helloworld.desktop
+    adb push asteroid-calendar /usr/bin/
+    adb push asteroid-calendar.desktop /usr/share/applications/
 
-A new icon should have already appeared on asteroid-launcher, try to run it and you should get the following result:
-<p align="center">[[http://pix.toile-libre.org/upload/original/1443963293.jpg]]</p>
-You can start by modifying helloworld.desktop which describes the icon on the apps launcher. Then modify main.qml to describe your UI. To get started with QML development you can read the [official tutorial](http://doc.qt.io/qt-5/qml-tutorial.html).
+If it wasn't already installed, a new icon should have already appeared on asteroid-launcher, try to run it and you should get a QtQuick Controls Calendar component.
+
+You can start by modifying occurrences of "asteroid-calendar" to your app's name. Then you can change the *.desktop file which describes the icon on the apps launcher. Then modify main.qml to describe your UI. To get started with QML development you can read the [official tutorial](http://doc.qt.io/qt-5/qml-tutorial.html).
 
 ### Tips and tricks
 If you want to start your app from the command line open a shell with adb shell and then run
 
-    XDG_RUNTIME_DIR=/tmp helloworld --platform wayland-egl
+    XDG_RUNTIME_DIR=/tmp asteroid-calendar --platform wayland-egl
 
 If you want to disable screen locking for easier development you can enable the demo mode of mce with:
 
