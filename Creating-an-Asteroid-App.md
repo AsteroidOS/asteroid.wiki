@@ -54,7 +54,7 @@ You can start by modifying occurrences of "asteroid-calendar" to your app's name
 ### Tips and tricks
 If you want to start your app from the command line open a shell with adb shell and then run
 
-    XDG_RUNTIME_DIR=/tmp asteroid-calendar --platform wayland-egl
+    XDG_RUNTIME_DIR=/run/user/1000/ asteroid-calendar --platform wayland-egl
 
 If you want to disable screen locking for easier development you can enable the demo mode of mce with:
 
