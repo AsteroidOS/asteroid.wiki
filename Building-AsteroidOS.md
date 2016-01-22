@@ -30,7 +30,7 @@ You can now try the built image without removing your Android Wear system.
 
 Send the build (which may take several minutes):
 
-    adb push build/tmp-glibc/deploy/images/dory/asteroid-image-dory.ext2 /sdcard/linux/rootfs.ext2
+    adb push -p build/tmp-glibc/deploy/images/dory/asteroid-image-dory.ext2 /sdcard/linux/rootfs.ext2
 
 Boot the build via fastboot (which you must do each time you want to boot into Asteroid instead of Android Wear):
 
