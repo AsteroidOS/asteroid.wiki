@@ -1,10 +1,7 @@
-AsteroidOS is a free and open-source community-centered smartwatch platform based on Qt5, OpenEmbedded and libhybris. [Qt5](http://qt.io/) is used to create a rock-solid user experience, [OpenEmbedded](http://www.openembedded.org/wiki/Main_Page) provides the build system and core components of the distribution and [libhybris](https://github.com/libhybris/libhybris) allows AsteroidOS to be run on top of Android Wear devices. It shares a lot of technological and philosophical choices with smartphones projects such as SailfishOS, NemoMobile, WebOS-Ports, SHR or Ubuntu Touch but adapted to the needs of smartwatches. For now the project is still in early stages and is in need of contributors.
+![](http://pix.toile-libre.org/upload/original/1453576576.jpg)
 
-### How can I contribute to AsteroidOS
-There are plenty of ways you can contribute to AsteroidOS. The first thing to do is probably to join the IRC Channel #asteroid on irc.freenode.net in order to discuss with other developers. Here are some of the things you can do :
-* Porting AsteroidOS: if you've got a smartwatch that isn't currently supported by AsteroidOS you can help us by extending the support to your platform. It isn't as hard as it seems and we will help you along the way.
-* Developing AsteroidOS: if you know how to use Qt5 and/or QML you can help us by adding new applications or improving the existing ones. If you know how to use OpenEmbedded you can package or maintain softwares and libraries.
-* Testing AsteroidOS: we spend a lot of time developing AsteroidOS however bugs can be hidden in many places. In order to improve the user experience we need people to build and test AsteroidOS in order to report problems.
-* Translating AsteroidOS: if you know two or more languages you can translate AsteroidOS's applications or online resources to improve the internationalization of the project.
-* Helping new-comers: AsteroidOS considers its community as its greatest strength, in order to nurture that strength we encourage mutual-aid. Joining the IRC channel is a great way to start.
-* Documenting AsteroidOS: maintaining this wiki up to date requires work and we would be glad to have people doing this.
+###### AsteroidOS is an open-source smartwatch OS based on Qt5, OpenEmbedded and libhybris.
+
+This wiki contains info about the project and how you can contribute to it. You can navigate with the right sidebar.
+
+For now the project is still in early stages and is in need of contributors. Among the things you can do, you can port AsteroidOS to new smartwatches, develop and translate apps and test the system on your own watch. In any way it's recommended to join the IRC channel [#asteroid on irc.freenode.net](http://webchat.freenode.net/?channels=%23asteroid&uio=OT10cnVlJjExPTQx30).
