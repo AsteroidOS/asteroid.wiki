@@ -1,6 +1,6 @@
 ![](http://pix.toile-libre.org/upload/original/1453576576.jpg)
 
-###### AsteroidOS is an open-source smartwatch OS based on Qt5, OpenEmbedded and libhybris.
+###### AsteroidOS is an open-source smartwatch OS.
 
 This wiki contains info about the project and how you can contribute to it. You can navigate with the right sidebar.
 
