@@ -1,18 +1,5 @@
 AsteroidOS is a large project and involves many activities. Here is a list of some of the things that should be done in the future. If you want to get started with one of those task get in touch with us via IRC on #asteroid@irc.freenode.net and take a look at the "Building AsteroidOS" and "Creating an AsteroidOS App" pages of this wiki.
 
-### Devices Porting
-- LG G Watch R
-- LG G Watch Urbane
-- LG G Watch Urbane v2 LTE
-- Motorola Moto 360
-- Motorola Moto 360 v2
-- Tag Heuer Connected
-- Samsung Gear Live
-- Sony Smartwatch 3
-- Asus ZenWatch
-- Asus ZenWatch 2
-- Huawei Watch
-
 ### Core Architecture
 - Retrieve and process info from the activity sensors on devices that have one
 - Wake up screen when tilted quickly (MCE)
@@ -21,9 +8,6 @@ AsteroidOS is a large project and involves many activities. Here is a list of so
 - Shrink android_manifest the same way as Mer did with droid-hal
 
 ### Applications
-- Settings
-- Timer
-- Stopwatch
 - Alarm
 - Compass
 - Agenda (sync to Sunrise/iCal/Google Calendar/Outlook Calendar)
