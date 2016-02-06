@@ -15,3 +15,31 @@ Systemd loads many components like
 - Asteroid-Launcher which is the desktop and wayland compositior.
 
 ![Summary diagram](http://pix.toile-libre.org/upload/original/1450015008.jpg)
+
+## Troubleshooting the boot process
+The default initramfs has a section to enable adbd on the watch before booting into the rootfs. You can enable it by appending `enable_adb` to the boot kernel's parameters, and when you boot the watch, you will be able to access `adb shell`.
+
+For example, the bass watch [initscript](https://github.com/AsteroidOS/meta-bass-hybris/blob/master/recipes-core%2Finitrdscripts%2Finitramfs-boot-android%2Finit.sh#L50) and [kernel configuration line](https://github.com/AsteroidOS/meta-bass-hybris/blob/master/recipes-kernel%2Flinux%2Flinux-bass%2Fimg_info#L10).
+
+### Troubleshooting systemd
+If you see the AsteroidOS logo (even for a split second), the watch is able to boot into the rootfs and launch systemd.
+
+Logs are normally stored in a tmpfs filesystem which is lost whenever the watch is rebooted. To disable the tmpfs mount, first mount the sdcard card containing the rootfs, and then the rootfs:
+
+```
+# . /machine.conf
+# mkdir /sdcard /rfs
+# mount /dev/$sdcard_partition /sdcard
+# mount -o loop /sdcard/media/0/linux/rootfs.ext2 /rfs
+```
+
+You can then disable the `/var/volatile` tmpfs mount and enable systemd journal logging (/var/log is a symlink to /var/volatile/log):
+```
+# sed -i '/volatile/d' /rfs/etc/fstab
+# mkdir /rfs/var/log/journal
+```
+
+Once you reboot into the rootfs partition (it'll fail again), you can hop back into the `adb shell` and read the journal:
+```
+# chroot /rfs /bin/journalctl
+```
