@@ -4,7 +4,7 @@ At the moment, AsteroidOS only runs on the LG G Watch(dory) but this page aims a
 | ---------- | ----------------- | ------------ | --------------------------------------------------- |
 | LG         | G Watch           | QCOM APQ8026 | Maintainer: kido, current default platform          |
 | LG         | G Watch R         | QCOM APQ8026 | ∅                                                   |
-| LG         | G Watch Urbane    | QCOM MSM8926 | ∅                                                   |
+| LG         | G Watch Urbane    | QCOM MSM8926 | Maintainer: TheAppleMan, works but the UI is not adapted yet |
 | LG         | G Watch Urbane v2 | QCOM MSM8926 | ∅                                                   |
 | Motorola   | Moto 360          | TI X3630ACBP | Needs a home-made adapter. Ask Nokius for more info |
 | Motorola   | Moto 360 v2       | TI X3630ACBP | ∅                                                   |
