@@ -6,7 +6,7 @@ Start by cloning the main repository using the following command:
     git clone https://github.com/AsteroidOS/asteroid.git
     cd asteroid/
 
-This repository only contains a shell script that populates *src/* with OpenEmbedded and the appropriate layers. Then, it setups the environment for a bitbake build. This command will setup a build for *dory*, the LG G Watch.
+This repository only contains a shell script that populates *src/* with OpenEmbedded and the appropriate layers. Then, it setups the environment for a bitbake build. This command will setup a build for *dory*, the LG G Watch, but you can also build an image for *bass*, the LG G Watch Urbane.
 
     . ./prepare-build.sh dory    # Be careful that this script must be sourced and not only ran.
 
