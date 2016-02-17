@@ -1,4 +1,4 @@
-At the moment, AsteroidOS only runs on the LG G Watch(dory) but this page aims at gathering info about the other platforms and porting effort in the future.
+At the moment, AsteroidOS only runs on the LG G Watch(dory) and LG G Watch Urbane (bass) but this page aims at gathering info about the other platforms and porting effort in the future.
 
 |    Brand   | Model             |      SoC     |                        Notes                        |
 | ---------- | ----------------- | ------------ | --------------------------------------------------- |
