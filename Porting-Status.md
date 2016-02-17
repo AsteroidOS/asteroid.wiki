@@ -9,6 +9,7 @@ At the moment, AsteroidOS only runs on the LG G Watch(dory) but this page aims a
 | Motorola   | Moto 360          | TI X3630ACBP | Needs a home-made adapter. Ask Nokius for more info |
 | Motorola   | Moto 360 v2       | TI X3630ACBP | ∅                                                   |
 | Tag Heuer  | Connected         | I Atom Z34XX | ∅                                                   |
+| Fossil     | Q Founder         | I Atom Z34XX | ∅                                                   |
 | Samsung    | Gear Live         | QCOM APQ8026 | ∅                                                   |
 | Sony       | Smartwatch 3      | BCM23550     | ∅                                                   |
 | Asus       | Zenwatch          | QCOM APQ8026 | ∅                                                   |
