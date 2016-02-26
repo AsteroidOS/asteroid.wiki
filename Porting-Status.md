@@ -1,5 +1,8 @@
 At the moment, AsteroidOS only runs on the LG G Watch(dory) and LG G Watch Urbane (bass) but this page aims at gathering info about the other platforms and porting effort in the future.
 
+### Android Wear
+The Android Wear smartwatches are the most widespread and easy to support. The source code of their kernels is usually easily available and the drivers can be supported with libhybris. Those watches are the current priority of AsteroidOS.
+
 |    Brand   | Model             |      SoC     |                        Notes                        |
 | ---------- | ----------------- | ------------ | --------------------------------------------------- |
 | LG         | G Watch           | QCOM APQ8026 | Maintainer: kido, current default platform          |
@@ -15,3 +18,9 @@ At the moment, AsteroidOS only runs on the LG G Watch(dory) and LG G Watch Urban
 | Asus       | Zenwatch          | QCOM APQ8026 | ∅                                                   |
 | Asus       | Zenwatch v2       | QCOM APQ8026 | ∅                                                   |
 | Huawei     | Watch             | QCOM APQ8026 | ∅                                                   |
+
+### Tizen Smartwatches
+The Samsung Gear S, S2 and S2 Classic might be supported by AsteroidOS in the future but they will require more work than the other watches. Someone already got interested in the S2 port but gave up because he couldn't find the kernel's defconfig.
+
+### Other smartwatches
+There are many Android (non-Wear) smartwatches available for a lower price. (e.g: the Omate *, Sony SW, Intex iRist, zWatch etc...) It might be more difficult to get access to the kernel's or android tree of those devices but libhybris could also make running AsteroidOS on top of them possible.
