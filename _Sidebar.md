@@ -16,4 +16,3 @@
 * [Creating an Asteroid App](https://github.com/AsteroidOS/asteroid/wiki/Creating-an-Asteroid-App)
 * [Watchfaces creation](https://github.com/AsteroidOS/asteroid/wiki/Watchfaces-creation)
 * [Building AsteroidOS](https://github.com/AsteroidOS/asteroid/wiki/Building-AsteroidOS)
-* [User experience guidelines](https://github.com/AsteroidOS/asteroid/wiki/User-experience-guidelines)
