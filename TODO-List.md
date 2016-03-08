@@ -8,16 +8,23 @@ AsteroidOS is a large project and involves many activities. Here is a list of so
 - Shrink android_manifest the same way as Mer did with droid-hal
 
 ### Applications
+#####Done:
 - Alarm
-- Compass
 - Agenda (sync to Sunrise/iCal/Google Calendar/Outlook Calendar)
-- Phone answering
-- Music player (via bluetooth)
-- Memo (text and voice)
+
+#####TODO:
+- Compass
+- Phone app
+- Music player (via bluetooth/music files in SD card)
+- Memo notes (text and voice, synced from phone)
 - Maps (offline with [maps.me](https://en.wikipedia.org/wiki/MAPS.ME) / online using bluetooth to phone with [OpenStreetMap](https://www.openstreetmap.org/) ?)
 - Health tracker
 - Weather ( [openWeatherMap](http://openweathermap.org/) ?)
 - Personal assistant (via [Sirius](http://sirius.clarity-lab.org/) ?)
+
+Most of these applications will be completed when Asteroid OS gains Bluetooth sync with the phone (using open source app GadgetBridge) as they need data from a smartphone (phone, music, maps, weather...)
+
+You can learn more about creating Qt apps for Asteroid OS here: https://github.com/AsteroidOS/asteroid/wiki/Creating-an-Asteroid-App
 
 ### Online Infrastructure
 - Create a Jenkins server for AsteroidOS daily-builds and packages repositories
