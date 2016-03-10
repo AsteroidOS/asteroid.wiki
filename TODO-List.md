@@ -8,13 +8,9 @@ AsteroidOS is a large project and involves many activities. Here is a list of so
 - Shrink android_manifest the same way as Mer did with droid-hal
 
 ### Applications
-#####Done:
-- Alarm
-- Agenda (sync to Sunrise/iCal/Google Calendar/Outlook Calendar)
-
-#####TODO:
 - Compass
 - Phone app
+- Agenda (sync to Sunrise/iCal/Google Calendar/Outlook Calendar)
 - Music player (via bluetooth/music files in SD card)
 - Memo notes (text and voice, synced from phone)
 - Maps (offline with [maps.me](https://en.wikipedia.org/wiki/MAPS.ME) / online using bluetooth to phone with [OpenStreetMap](https://www.openstreetmap.org/) ?)
