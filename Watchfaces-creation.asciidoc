@@ -2,4 +2,4 @@ As of February 2016, there is no clean and easy way to change the asteroid-launc
 
 Watchfaces are written in QML so they are easy to prototype from a computer. You can install a QML development environment on your computer (for example with QtCreator or Terrarium which allows live-edit). And create your watchface without an AsteroidOS watch.
 
-You can start by grabbing https://github.com/AsteroidOS/asteroid-launcher/blob/master/qml/ClockPage.qml[the default watchface's code] and modify it to suit your need. Note that some adaptations will be needed like replacing "wallClock.time" by "new Date()" or putting the Item into a Window. There are many QML clock example codes available on the internet.
+You can start by grabbing https://github.com/AsteroidOS/asteroid-launcher/blob/master/qml/ClockPage.qml[the default watchface's code] and modify it to suit your need. Note that some adaptations will be needed like replacing `wallClock.time` by `new Date()` or putting the Item into a Window. There are many QML clock example codes available on the internet.
