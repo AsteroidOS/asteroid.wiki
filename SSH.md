@@ -1,15 +1,26 @@
 By default, you can get a remote shell on you smartwatch with the Android Debug Bridge tool and the "adb shell" command. However this shell suffers from a many limitations and you might prefer to get a standard SSH connection. To do so you need to setup a TCP connection with your watch. The procedure is different if you want to do it over USB or Wi-Fi (if your watch supports Wi-Fi)
 
 ### SSH over USB
-Your USB connection is currently used via adb so you have to notify the USB daemon *usb-moded* to setup a "developer connection". This is done on the watch with:
+To use SSH over USB's gadget mode you need to tell Connman to setup a manual IP for your watch. First of all, you need to get your usb's UID thanks to the "get-services" tool which is available in the "connman-tests" package under /usr/lib/connman/test/. The first line of this command's output should contain something like "gadget_*UID*_usb", note this UID and replace it when needed in the commands below.
 
-    usb_moded_util -s developer_mode
+Create a /var/lib/connman/gadget_*UID*_usb/ directory and in that directory create a "settings" file containing:
 
-On your computer you should have noticed a new ethernet device (check your dmesg). Assign it a fix IP like 192.168.2.14 for example and wait for it to connect. You can then ssh to the watch with
+    [gadget_*UID*_usb]
+    Favorite=true
+    IPv4.method=manual
+    IPv4.netmask_prefixlen=24
+    IPv4.local_address=192.168.0.133
+    IPv4.gateway=192.168.0.1
+    AutoConnect=true
+    Name=Wired
+    IPv6.method=off
+    IPv6.privacy=disabled
 
-    ssh ceres@192.168.2.14
+Now from your computer, setup your usb interface with the 192.168.0.1 IP and then you'll be able to connect to your watch with:
 
-/!\ Note that it currently answers "Connection refused". It should be fixed soon.
+    ssh ceres@192.168.0.133
+
+/!\ This UID and the gadget's mac address both seem to be re-generated at every boot so this config isn't persistent. We should try to find a solution.
 
 ### SSH over Wi-Fi
 
