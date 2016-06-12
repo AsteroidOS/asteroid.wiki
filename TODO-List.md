@@ -18,7 +18,7 @@ AsteroidOS is a large project and involves many activities. Here is a list of so
 - Weather ( [openWeatherMap](http://openweathermap.org/) ?)
 - Personal assistant (via [Sirius](http://sirius.clarity-lab.org/) ?)
 
-Most of these applications will be completed when Asteroid OS gains Bluetooth sync with the phone (using open source app GadgetBridge) as they need data from a smartphone (phone, music, maps, weather...)
+Most of these applications will be completed when Asteroid OS gains Bluetooth sync with the phone (using open source Android app [Asteroid OS Sync](https://github.com/AsteroidOS/AsteroidOSSync)) as they need data from a smartphone (phone, music, maps, weather...)
 
 You can learn more about creating Qt apps for Asteroid OS here: https://github.com/AsteroidOS/asteroid/wiki/Creating-an-Asteroid-App
 
