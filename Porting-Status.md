@@ -14,8 +14,8 @@ The Android Wear smartwatches are the most widespread and easy to support. The s
 | Tag Heuer  | Connected         | I Atom Z34XX | ∅                                                   |
 | Fossil     | Q Founder         | I Atom Z34XX | ∅                                                   |
 | Samsung    | Gear Live         | QCOM APQ8026 | ∅                                                   |
-| Sony       | Smartwatch 3      | BCM23550     | WIP by kido                                         |
-| Asus       | Zenwatch          | QCOM APQ8026 | WIP by locusf                                       |
+| Sony       | Smartwatch 3      | BCM23550     | WIP by kido, booting but segfault in videocore IV   |
+| Asus       | Zenwatch          | QCOM APQ8026 | WIP by locusf, booting but not adb shel             |
 | Asus       | Zenwatch v2       | QCOM APQ8026 | ∅                                                   |
 | Huawei     | Watch             | QCOM APQ8026 | ∅                                                   |
 
