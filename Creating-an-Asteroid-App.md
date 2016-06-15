@@ -36,7 +36,7 @@ Now that you are in QtCreator go to '*Tools->Options->Build & Run*' and
 * In the Qt Versions tab add the following qmake: */usr/local/oecore-x86_64/sysroots/x86_64-oesdk-linux/usr/bin/qt5/qmake*
 * In the Kits tab add a kit with the previously chosen Qt5 version and compiler, set the sysroot to */usr/local/oecore-x86_64/sysroots/armv7a-vfp-neon-oe-linux-gnueabi/* and let the other variables empty.
 
-**TODO:** Setup '*Tools->Options->Devices*' for automatic app installation (needs SSH: over PPP over adb ??)
+**TODO:** try to setup '*Tools->Options->Devices*' for automatic app installation over SSH.
 
 ### First app
 Asteroid-Calendar can act as a cool QML demo app available to make the first step into AsteroidOS development easier. You can clone it, build it, install it and then modify it to follow  your needs:
