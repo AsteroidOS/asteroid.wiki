@@ -19,7 +19,9 @@ After a while, the generated image should be available in *build/tmp-glibc/deplo
 **TODO:** Add the list of packages that should be installed on the host system in order to build an AsteroidOS image.
 
 ### Installing
-In order to use AsteroidOS, your LG G Watch's bootloader needs to be unlocked. It can be unlocked by rebooting into bootloader mode and unlock it. To reboot your watch to bootloader mode you need to enable developer mode in the android's settings. (If adb doesn't recognize your device use [this guide](http://ktnr74.blogspot.fr/2013/04/universal-udev-rule-for-all-android.html) and unplug replug your watch)
+*Note: On the LG G Watch, the Android settings can be opened without first coupling the device by holding the power button on the back just above the charging area.*
+
+In order to use AsteroidOS, your watch's bootloader needs to be unlocked. It can be unlocked by rebooting into bootloader mode and unlocking it. To reboot your watch to bootloader mode, you need to enable ADB/Android Debugging in Android's settings. ADB Debugging is normally listed under Developer options, which may need to be enabled by tapping Build number in the About page several times. If adb doesn't recognize your device and you are sure you have enabled ADB Debugging in Developer options, use [this guide](http://ktnr74.blogspot.fr/2013/04/universal-udev-rule-for-all-android.html) and unplug and replug your watch.
 
     adb reboot bootloader
     fastboot oem unlock # Accept the notice message
