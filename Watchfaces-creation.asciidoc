@@ -1,5 +1,23 @@
-As of February 2016, there is no clean and easy way to change the asteroid-launcher's watchface. However you can already help the project by creating watchfaces that could be included in the default installation in the near future.
+Watchface creation is fairly simple, requiring only QML knowledge. This guide will walk you through the steps.
 
-Watchfaces are written in QML so they are easy to prototype from a computer. You can install a QML development environment on your computer (for example with QtCreator or Terrarium which allows live-edit). And create your watchface without an AsteroidOS watch.
+# Preparing watchface creation
+First, clone the https://github.com/AsteroidOS/asteroid-launcher repository as it contains all watchfaces. Then, navigate to the "watchfaces" directory. In here, copy 000-default-digital.qml to a new file to use as a base for watchface creation.
 
-You can start by grabbing https://github.com/AsteroidOS/asteroid-launcher/blob/master/qml/ClockPage.qml[the default watchface's code] and modify it to suit your need. Note that some adaptations will be needed like replacing `wallClock.time` by `new Date()` or putting the Item into a Window. There are many QML clock example codes available on the internet.
+# Testing your watchface locally
+To test your watchface locally, I personally open the qml file using qmlscene: `qmlscene xxx-my-watchface.qml`. Of course, other QML previewing tools should work too.
+
+To be able to test properly, replace all references to `wallClock.time` with `new Date()`, place an image in the same directory named `background.jpg` and put the following code just below the first Item statement:
+```
+    Image {
+        source: "background.jpg"
+        width: 160
+        height: 160
+    }
+```
+
+The above code allows you to see what the watchface would look like on an actual device, as qmlscene by default uses a pure white background.
+
+# Testing on the watch
+Make sure to replace all instances of `new Date()` with `wallClock.time` and remove the background `Image` statement. Then, simply push it to the watch: `adb push xxx-my-watchface.qml /usr/share/asteroid-launcher/watchfaces/`. You can then go to watchfaces in the AsteroidOS settings. If you also pushed an `xxx-my-watchface.jpg` file, this will be used as preview. Otherwise, you will have to tap a white square to activate it.
+
+If you want to update the watchface, you have to push the new version to the device. Do note that AsteroidOS may cache the watchface, so you may need to reboot the device to see your update properly.
