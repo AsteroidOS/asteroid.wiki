@@ -11,7 +11,6 @@
 ###### Get involved
 
 * [TODO List](https://github.com/AsteroidOS/asteroid/wiki/TODO-List)
-* [Building AsteroidOS](https://github.com/AsteroidOS/asteroid/wiki/Building-AsteroidOS)
 * [Porting Guide](https://github.com/AsteroidOS/asteroid/wiki/Porting-Guide)
 * [Porting Status](https://github.com/AsteroidOS/asteroid/wiki/Porting-Status)
 * [Creating an Asteroid App](https://github.com/AsteroidOS/asteroid/wiki/Creating-an-Asteroid-App)
