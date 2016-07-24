@@ -16,4 +16,5 @@
 * [Porting Status](https://github.com/AsteroidOS/asteroid/wiki/Porting-Status)
 * [Creating an Asteroid App](https://github.com/AsteroidOS/asteroid/wiki/Creating-an-Asteroid-App)
 * [Watchfaces creation](https://github.com/AsteroidOS/asteroid/wiki/Watchfaces-creation)
+* [Translating AsteroidOS](https://github.com/AsteroidOS/asteroid/wiki/Translating-AsteroidOS)
 * [Building AsteroidOS](https://github.com/AsteroidOS/asteroid/wiki/Building-AsteroidOS)
