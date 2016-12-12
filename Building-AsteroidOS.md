@@ -8,7 +8,7 @@ Start by cloning the main repository using the following command:
 
 This repository only contains a shell script that populates *src/* with OpenEmbedded and the appropriate layers. Then, it setups the environment for a bitbake build. This command will setup a build for *dory*, the LG G Watch, but you can also build an image for *bass*, the LG G Watch Urbane.
 
-    . ./prepare-build.sh dory    # Be careful that this script must be sourced and not only ran.
+    source ./prepare-build.sh dory    # Be careful that this script must be sourced and not only ran.
 
 Now that the environment is correctly setup, you should be in the build directory. You can now 'bake' your asteroid system. If you want to get debugging symbols and tools use *asteroid-image-dbg*. If you want to develop on the target system use *asteroid-image-dev*.
 
