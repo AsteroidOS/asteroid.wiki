@@ -8,6 +8,8 @@ Replace references to dory in conf/ by yourWatchName, don't forget to adapt the 
 ### Creating an appropriate Linux kernel defconfig
 You first have to find the git repository containing the source code of the watch you want to work on. Then try to find the corresponding defconfig, it should probably be in arch/arm/configs/ (e.g: dory_defconfig). Copy this defconfig somewhere and use the check-defconfig script in the scripts/ directory of the meta-asteroid layer. You can copy your new defconfig onto meta-yourWatch/recipes-kernel/linux/linux-yourWatch/defconfig. Then modify meta-yourWatch/recipes-kernel/linux/linux-yourWatch_*.bb to suit the information of your kernel (for example change the branch, repository and SRCREV commit hash)
 
+When you make changes to your defconfig, run the [check-config script in the meta-asteroid](https://github.com/AsteroidOS/meta-asteroid/blob/master/scripts/check-config) repo on the defconfig, to ensure required options are set.
+
 ### Building the Android's /system/ directory
 Only some components are needed from Android, so we don't need to build a full Android system. We will start by cloning a stripped down Android source tree and compile the drivers that are needed. You can find detailed info of the adaptations that have been made for dory in meta-dory-hybris/README-system-dir. You will probably have to adapt it to your own needs. Once you get a working /system/ directory you can modify meta-yourWatch-hybris/recipes-android/android/android_yourWatch-*.bb to use your dir.
 
