@@ -17,6 +17,7 @@ The Android Wear smartwatches are the most widespread and easy to support. The s
 | Sony       | Smartwatch 3      | BCM23550     | Maintainer: kido, up and running, needs proper packaging though |
 | Asus       | Zenwatch          | QCOM APQ8026 | WIP by locusf, booting but not adb shel             |
 | Asus       | Zenwatch v2       | QCOM APQ8026 | Maintainer Lrs121: works great but touchscreen sometimes gets disabled |
+| Asus       | Zenwatch v3       | QCOM APQ8009W | Maintainer: anYc, basic support (display, touch, buttons, battery) |
 | Huawei     | Watch             | QCOM APQ8026 | ∅                                                   |
 
 ### Tizen Smartwatches
