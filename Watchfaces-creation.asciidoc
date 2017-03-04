@@ -18,6 +18,6 @@ To be able to test properly, replace all references to `wallClock.time` with `ne
 The above code allows you to see what the watchface would look like on an actual device, as qmlscene by default uses a pure white background.
 
 # Testing on the watch
-Make sure to replace all instances of `new Date()` with `wallClock.time` and remove the background `Image` statement. Then, simply push it to the watch: `adb push xxx-my-watchface.qml /usr/share/asteroid-launcher/watchfaces/`. You can then go to watchfaces in the AsteroidOS settings. If you also pushed an `xxx-my-watchface.jpg` file, this will be used as preview. Otherwise, you will have to tap a white square to activate it.
+Make sure to replace all instances of `new Date()` with `wallClock.time` and remove the background `Image` statement. Then, simply push it to the watch: `adb push xxx-my-watchface.qml /usr/share/asteroid-launcher/watchfaces/`. You can then go to watchfaces in the AsteroidOS settings.
 
 If you want to update the watchface, you have to push the new version to the device. Do note that AsteroidOS may cache the watchface. The easiest way to fix this is to "restart" the device by running the following command: `adb shell systemctl restart user@1000`.
