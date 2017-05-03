@@ -9,7 +9,7 @@ The Android Wear smartwatches are the most widespread and easy to support. The s
 | LG         | G Watch R         | QCOM APQ8026 | ∅                                                   |
 | LG         | G Watch Urbane    | QCOM MSM8926 | Maintainer: TheAppleMan, works but the UI is not adapted yet |
 | LG         | G Watch Urbane v2 | QCOM MSM8926 | ∅                                                   |
-| Motorola   | Moto 360          | TI X3630ACBP | Needs a home-made adapter. Ask Nokius for more info |
+| Motorola   | Moto 360          | TI X3630ACBP | WIP by mknrls, port in progress |
 | Motorola   | Moto 360 v2       | TI X3630ACBP | ∅                                                   |
 | Tag Heuer  | Connected         | I Atom Z34XX | ∅                                                   |
 | Fossil     | Q Founder         | I Atom Z34XX | ∅                                                   |
